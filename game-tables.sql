@@ -3,6 +3,7 @@ CREATE TABLE players (
     first_name varchar(50) NOT NULL,
     last_name varchar(50) NOT NULL,
     country varchar(50),
+    rating_december_2026
     date_of_birth date
 );
 
